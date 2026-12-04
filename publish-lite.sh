@@ -15,7 +15,7 @@ OWNER=$(gh api user --jq .login)
 if gh repo view "$OWNER/repo-xray-lite" >/dev/null 2>&1; then
   echo "-- $OWNER/repo-xray-lite exists; pushing the current state"
   git remote get-url origin >/dev/null 2>&1 || git remote add origin "https://github.com/$OWNER/repo-xray-lite"
-  git push -u origin master
+  git push -u origin "$(git rev-parse --abbrev-ref HEAD)"
 else
   gh repo create repo-xray-lite --public --source=. --push \
     --description "One file, no dependencies: how do I run this, what changes constantly, who owns it, is a credential committed. Never runs your code."
