@@ -116,6 +116,15 @@ how-do-I-run-it findings, and the output says history was skipped.
 --max-commits N   how much history to read (default 4000)
 ```
 
+## Reading the output without being misled
+
+A static reader produces confident, checkable claims, and a quarter of them are wrong. The eleven
+structural reasons that happens — with real numbers from netbox, immich, outline and documenso —
+are catalogued here:
+**[Why your code-analysis tool is lying to you](https://github.com/AlexEnabled/codebase-takeover-kit)**.
+
+Worth reading before you put any tool's output in front of a client.
+
 ## Licence
 
 MIT. Use it at work, in client engagements, inside other tools, anywhere.
