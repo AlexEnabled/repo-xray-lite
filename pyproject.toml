@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "repo-xray-lite"
+version = "1.0.0"
+description = "A one-screen brief on a codebase you have never seen. One file, no dependencies, never runs your code."
+readme = "README.md"
+requires-python = ">=3.8"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "AlexEnabled" }]
+keywords = [
+    "static-analysis", "codebase", "onboarding", "code-review",
+    "technical-debt", "code-quality", "git", "cli", "audit", "legacy-code",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Utilities",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/AlexEnabled/repo-xray-lite"
+Source = "https://github.com/AlexEnabled/repo-xray-lite"
+
+[project.scripts]
+repo-xray-lite = "repo_xray_lite:main"
+
+[tool.setuptools]
+py-modules = ["repo_xray_lite"]
