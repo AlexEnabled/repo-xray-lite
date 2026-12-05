@@ -98,7 +98,7 @@ The full version also writes a self-contained HTML page instead of terminal text
 straight to a client, with `--anonymise` and `--label` to keep names and local paths out of it.
 
 - **See five real reports, free, no sign-up:** https://alexenabled.github.io/repo-xray-samples/
-- **Repo X-Ray, $39:** https://appenable.gumroad.com/l/aiblnz
+- **Repo X-Ray, $39:** https://appenable.gumroad.com/l/repo-xray
 
 ## Install
 
